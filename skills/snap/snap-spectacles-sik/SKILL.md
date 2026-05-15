@@ -81,7 +81,7 @@ Before claiming an interaction works:
 - [ ] Event subscriptions are bound in `onAwake` / `onStart` and unbound in `onDestroy` / `onDisable`.
 - [ ] Tested with the actual hand pose, not just the editor mouse.
 - [ ] Two-handed manipulation (if used) is tested with both hands tracking.
-- [ ] The interaction is glanceable — see [[../snap-spectacles-design/references/glanceable-interactions]].
+- [ ] The interaction is glanceable — see [[../../meta/meta-display-design/references/glanceable-principle]].
 
 ## Smoke test
 

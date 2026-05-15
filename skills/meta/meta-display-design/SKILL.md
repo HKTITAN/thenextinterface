@@ -14,6 +14,8 @@ metadata:
 
 A Web App on Meta Ray-Ban Display is not a small phone app. It runs in a 600×600 additive overlay on the world, in 2-second glances, with a D-pad and no continuous cursor. The patterns that work are narrower than they look. This skill is the design layer that sits next to the Web Apps technical skill.
 
+The cross-vendor foundation for these principles lives in **[`GUIDELINES.md`](../../../GUIDELINES.md)** at the repo root — the bible for display-wearable design. This skill is the Meta-specific application; read GUIDELINES.md for the universal principles, this skill for what's specific to MRBD.
+
 ## When to load
 
 Triggers:
@@ -93,6 +95,10 @@ If this skill loaded correctly, the agent should answer:
 - [[../meta-wearables/SKILL]] — picking a device.
 - [[../meta-display-webapps/SKILL]] — the technical surface this design layer rides on.
 - [[../meta-wearables-dat/SKILL]] — for DAT-based mobile-app UI, this skill applies less; the phone is the design surface.
+
+## Cross-vendor reference
+
+- **[`GUIDELINES.md`](../../../GUIDELINES.md)** at the repo root — the cross-vendor design bible. This skill is the Meta-specific application of those principles.
 
 ## Sources
 

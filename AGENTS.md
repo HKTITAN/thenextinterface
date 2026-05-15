@@ -16,6 +16,7 @@ This repo contains **only Markdown** — no source code to compile, no runtime t
 .
 ├── AGENTS.md                      # this file
 ├── README.md                      # human-facing intro + install + paste-into-agent block
+├── GUIDELINES.md                  # the design bible for display wearables
 ├── LICENSE                        # MIT
 ├── .gitignore
 ├── .markdownlint.jsonc
@@ -52,6 +53,16 @@ The closest `AGENTS.md` to the file you're editing wins; only this top-level one
 | `snap-spectacles-navigation` | snap | Custom Locations, Places API, Navigation Kit |
 | `snap-spectacles-mobile-kit` | snap | BLE + phone companion + Arduino integration |
 | `snap-spectacles-design` | snap | FOV, comfort, performance, publishing |
+
+## The design bible
+
+[`GUIDELINES.md`](./GUIDELINES.md) at the repo root is the cross-vendor design reference for display wearables. When a skill makes a design recommendation, it should be traceable to a section of GUIDELINES.md. The provider-specific design skills (`meta-display-design`, `snap-spectacles-design`) **apply** the guidelines to a specific vendor; GUIDELINES.md is the foundation.
+
+Rules:
+
+- When a vendor doc disagrees on a *specific value* (viewport size, exact font floor), follow the vendor.
+- When a vendor doc is silent on a *principle* (when to body-lock, how to encode state), follow GUIDELINES.md.
+- When you find a principle that needs updating, update GUIDELINES.md (with rationale). Don't fork the principles into the vendor skill.
 
 ## The 4 stub providers
 

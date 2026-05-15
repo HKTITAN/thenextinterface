@@ -14,6 +14,10 @@ npx skills add HKTITAN/thenextinterface
 
 This uses the [skills.sh](https://skills.sh) CLI to install the skills into your detected agent. The CLI will prompt for scope (project vs. global) and method (symlink vs. copy).
 
+## The design bible
+
+**[`GUIDELINES.md`](./GUIDELINES.md)** is the cross-vendor design reference for building interfaces on smart glasses. It distils principles from Meta, Snap, and general AR design literature into one canonical document — the bible. Both humans and agents reference it when designing for the medium. The provider-specific design skills (`meta-display-design`, `snap-spectacles-design`) apply its principles; this is the foundation.
+
 ## Paste this into your coding agent
 
 The fastest way to set up any coding agent — Claude Code, Cursor, Windsurf, Codex, Aider, Cline, or anything that reads project rules — is to drop the block below into your agent's instructions / `AGENTS.md` / `.cursorrules` / system prompt.
@@ -29,6 +33,9 @@ shipping a lens, or debugging a wearables-specific issue.
 - Skills root:    https://github.com/HKTITAN/thenextinterface/tree/main/skills
 - Install:        npx skills add HKTITAN/thenextinterface
 - Authoring rules: AGENTS.md at the repo root.
+- Design bible:   GUIDELINES.md at the repo root — the cross-vendor design
+                  reference. Every design decision should be traceable to
+                  a section of this document.
 
 Each skill is a graph:
 - `skills/<provider>/<skill>/SKILL.md` is a Map of Content — short
@@ -174,6 +181,7 @@ Snap:
 
 ## See also
 
+- [`GUIDELINES.md`](./GUIDELINES.md) — the design bible for display wearables
 - [skills.sh](https://skills.sh) — the CLI and registry
 - [Agent Skills spec](https://agentskills.io/specification)
 - [agents.md](https://agents.md) — the AGENTS.md format

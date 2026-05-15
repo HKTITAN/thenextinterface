@@ -1,6 +1,6 @@
 # Voice
 
-How the skills in this repo sound.
+How the skills in this repo sound. Companion file: [`../../GUIDELINES.md`](../../GUIDELINES.md) for the broader design voice and copy guidelines that apply to the content of the skills, not just their writing style.
 
 ## Action-oriented, cite-everything
 

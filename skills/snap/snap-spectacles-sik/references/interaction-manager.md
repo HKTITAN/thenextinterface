@@ -25,7 +25,7 @@ The three classes:
 
 The standard setup:
 
-1. Install SIK from the [[../../snap-spectacles-build/references/asset-library]].
+1. Install SIK from the [[../snap-spectacles-build/references/asset-library]].
 2. Drag the `SpectaclesInteractionKit.prefab` into your scene hierarchy.
 3. The prefab contains an InteractionManager component and the default Interactors.
 4. The InteractionManager auto-discovers Interactables in the scene.
@@ -85,7 +85,7 @@ The pattern transfers: never reinvent the dispatcher; never trust the input with
 ## Apply to your app
 
 - Is there exactly one InteractionManager in your scene? Verify.
-- Are your event subscriptions bound at the right lifecycle moment ([[../../snap-spectacles-build/references/lifecycle-hooks]])?
+- Are your event subscriptions bound at the right lifecycle moment ([[../snap-spectacles-build/references/lifecycle-hooks]])?
 - Have you tested what happens when an Interactor's target is `null` (e.g., user pointing at empty space)? Your code should handle it gracefully.
 
 ## See also
