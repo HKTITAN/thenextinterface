@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.local
+*.log
+.vscode/
+.idea/
+.cache/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
